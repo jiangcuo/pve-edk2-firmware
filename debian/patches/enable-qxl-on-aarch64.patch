@@ -1,0 +1,50 @@
+diff --git a/ArmVirtPkg/ArmVirtQemu.dsc b/ArmVirtPkg/ArmVirtQemu.dsc
+index 1ba63d2..329c7cb 100644
+--- a/ArmVirtPkg/ArmVirtQemu.dsc
++++ b/ArmVirtPkg/ArmVirtQemu.dsc
+@@ -549,6 +549,7 @@
+   #
+   OvmfPkg/QemuRamfbDxe/QemuRamfbDxe.inf
+   OvmfPkg/VirtioGpuDxe/VirtioGpu.inf
++  OvmfPkg/QemuVideoDxe/QemuVideoDxe.inf
+   OvmfPkg/PlatformDxe/Platform.inf
+ 
+   #
+diff --git a/ArmVirtPkg/ArmVirtQemu.fdf b/ArmVirtPkg/ArmVirtQemu.fdf
+index ac2040a..073b793 100644
+--- a/ArmVirtPkg/ArmVirtQemu.fdf
++++ b/ArmVirtPkg/ArmVirtQemu.fdf
+@@ -125,3 +125,8 @@ READ_LOCK_STATUS   = TRUE
+   }
+ 
+ !include ArmVirtRules.fdf.inc
++
++#
++# VGA Module
++#
++# INF OvmfPkg/QemuVideoDxe/QemuVideoDxe.inf
+\ No newline at end of file
+diff --git a/ArmVirtPkg/ArmVirtQemuFvMain.fdf.inc b/ArmVirtPkg/ArmVirtQemuFvMain.fdf.inc
+index 3890600..b466acc 100644
+--- a/ArmVirtPkg/ArmVirtQemuFvMain.fdf.inc
++++ b/ArmVirtPkg/ArmVirtQemuFvMain.fdf.inc
+@@ -166,6 +166,7 @@ READ_LOCK_STATUS   = TRUE
+   #
+   INF OvmfPkg/QemuRamfbDxe/QemuRamfbDxe.inf
+   INF OvmfPkg/VirtioGpuDxe/VirtioGpu.inf
++  INF OvmfPkg/QemuVideoDxe/QemuVideoDxe.inf
+   INF OvmfPkg/PlatformDxe/Platform.inf
+ 
+   #
+diff --git a/ArmVirtPkg/ArmVirtQemuKernel.dsc b/ArmVirtPkg/ArmVirtQemuKernel.dsc
+index 9927bda..f543da6 100644
+--- a/ArmVirtPkg/ArmVirtQemuKernel.dsc
++++ b/ArmVirtPkg/ArmVirtQemuKernel.dsc
+@@ -459,6 +459,7 @@
+   #
+   OvmfPkg/QemuRamfbDxe/QemuRamfbDxe.inf
+   OvmfPkg/VirtioGpuDxe/VirtioGpu.inf
++  OvmfPkg/QemuVideoDxe/QemuVideoDxe.inf
+   OvmfPkg/PlatformDxe/Platform.inf
+ 
+   #
