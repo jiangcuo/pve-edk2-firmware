@@ -1,0 +1,50 @@
+diff --git a/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.dsc b/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.dsc
+index df6a6e19571d..b4418f765c88 100644
+--- a/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.dsc
++++ b/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.dsc
+@@ -584,12 +584,18 @@
+   OvmfPkg/VirtioNetDxe/VirtioNet.inf
+ 
+   #
+-  # IDE/SCSI
++  # SCSI
+   #
+-  MdeModulePkg/Bus/Pci/SataControllerDxe/SataControllerDxe.inf
+   MdeModulePkg/Bus/Scsi/ScsiBusDxe/ScsiBusDxe.inf
+   MdeModulePkg/Bus/Scsi/ScsiDiskDxe/ScsiDiskDxe.inf
+ 
++  #
++  # SATA
++  #
++  MdeModulePkg/Bus/Pci/SataControllerDxe/SataControllerDxe.inf
++  MdeModulePkg/Bus/Ata/AtaBusDxe/AtaBusDxe.inf
++  MdeModulePkg/Bus/Ata/AtaAtapiPassThru/AtaAtapiPassThru.inf
++
+   #
+   # NVME Driver
+   #
+diff --git a/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.fdf b/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.fdf
+index ac197ade80f7..f612b99944b2 100644
+--- a/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.fdf
++++ b/OvmfPkg/LoongArchVirt/LoongArchVirtQemu.fdf
+@@ -111,12 +111,18 @@ INF  OvmfPkg/VirtioGpuDxe/VirtioGpu.inf
+ INF  OvmfPkg/PlatformDxe/Platform.inf
+ 
+ #
+-# SATA/SCSI
++# SCSI
+ #
+-INF  MdeModulePkg/Bus/Pci/SataControllerDxe/SataControllerDxe.inf
+ INF  MdeModulePkg/Bus/Scsi/ScsiBusDxe/ScsiBusDxe.inf
+ INF  MdeModulePkg/Bus/Scsi/ScsiDiskDxe/ScsiDiskDxe.inf
+ 
++#
++# SATA
++#
++INF  MdeModulePkg/Bus/Pci/SataControllerDxe/SataControllerDxe.inf
++INF  MdeModulePkg/Bus/Ata/AtaBusDxe/AtaBusDxe.inf
++INF  MdeModulePkg/Bus/Ata/AtaAtapiPassThru/AtaAtapiPassThru.inf
++
+ #
+ # NVME
+ #

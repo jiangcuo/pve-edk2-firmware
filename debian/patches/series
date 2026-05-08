@@ -7,3 +7,5 @@ Revert-UefiCpuPkg-Produce-EFI-memory-attributes-prot.patch
 UefiCpuPkg-MpInitLib-Fix-split-lock-violation-from-M.patch
 UefiCpuPkg-PiSmmCpuDxeSmm-Safe-handling-of-IDT-regis.patch
 OvmfPkg-Expand-EnrollDefaultKeys-with-Microsoft-2023.patch
+ArmVirtPkg-Add-SATA-driver-to-AArch64-QEMU-Virt-OVMF.patch
+LoongArchVirt-Add-SATA-support.patch
